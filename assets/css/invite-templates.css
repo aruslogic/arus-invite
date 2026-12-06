@@ -1,8 +1,6 @@
-/* The shared invitation engine keeps common structure and behaviour while
-   these art directions give each collection its own visual signature. */
+/* Shared invitation engine; each collection changes its own visual art direction. */
 .invite[data-template="ivory"] .invite-hero:before{border-style:double;border-width:3px}
 .invite[data-template="ivory"] .event-card{box-shadow:0 12px 35px #40352812}
-
 .invite[data-template="garden"] .invite-hero{background-image:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--accent) 12%,var(--bg)),transparent 53%)}
 .invite[data-template="garden"] .invite-hero:before{inset:24px 12% 24px;border-radius:190px 190px 4px 4px;border-style:solid}
 .invite[data-template="garden"] .invite-hero:after{inset:31px calc(12% + 7px) 31px;border-radius:184px 184px 0 0;border-style:dotted}
@@ -11,7 +9,6 @@
 .invite[data-template="garden"] .event-card:before{border-radius:140px 140px 0 0;inset:13px 13px 0}
 .invite[data-template="garden"] .event-card:after{border-radius:132px 132px 0 0;inset:19px 19px 0}
 .invite[data-template="garden"] .gallery-art{border-radius:100px 100px 2px 2px}
-
 .invite[data-template="seri"] .invite-hero{background-image:linear-gradient(45deg,color-mix(in srgb,var(--accent) 6%,transparent) 25%,transparent 25%,transparent 75%,color-mix(in srgb,var(--accent) 6%,transparent) 75%),linear-gradient(45deg,color-mix(in srgb,var(--accent) 6%,transparent) 25%,transparent 25%,transparent 75%,color-mix(in srgb,var(--accent) 6%,transparent) 75%);background-size:22px 22px;background-position:0 0,11px 11px}
 .invite[data-template="seri"] .invite-hero:before{inset:24px;border-width:2px}
 .invite[data-template="seri"] .invite-hero:after{inset:34px;border-style:dashed}
@@ -20,4 +17,68 @@
 .invite[data-template="seri"] .event-card:before{inset:20px;border-width:2px}
 .invite[data-template="seri"] .event-card:after{inset:28px;border-style:dashed}
 .invite[data-template="seri"] .gallery-art{border:1px solid color-mix(in srgb,var(--accent) 52%,transparent);outline:1px solid color-mix(in srgb,var(--accent) 24%,transparent);outline-offset:4px}
-@media(max-width:650px){.invite[data-template="garden"] .invite-hero:before{inset:18px 8%}.invite[data-template="garden"] .invite-hero:after{inset:25px calc(8% + 7px)}}
+
+.invite[data-template="hydrangea"] .invite-hero{background-image:radial-gradient(ellipse at 18% 20%,color-mix(in srgb,var(--accent) 20%,transparent) 0 6%,transparent 18%),radial-gradient(ellipse at 82% 32%,color-mix(in srgb,var(--accent) 15%,transparent) 0 8%,transparent 21%),radial-gradient(ellipse at 23% 75%,color-mix(in srgb,var(--accent) 12%,transparent) 0 9%,transparent 23%)}
+.invite[data-template="hydrangea"] .invite-hero:before{inset:18px;border-radius:48% 48% 3px 3px;border-style:solid}
+.invite[data-template="hydrangea"] .invite-hero:after{inset:27px;border-radius:46% 46% 0 0;border-style:dashed}
+.invite[data-template="hydrangea"] .invite-hero-ornament{font-size:140px;opacity:.14}
+.invite[data-template="hydrangea"] .event-card{background:radial-gradient(circle at 25% 24%,color-mix(in srgb,var(--accent) 23%,transparent),transparent 27%),color-mix(in srgb,var(--soft) 65%,var(--bg))}
+.invite[data-template="hydrangea"] .event-card:before{inset:14px;border-radius:48% 48% 2px 2px}
+.invite[data-template="hydrangea"] .gallery-art{border-radius:46% 46% 3px 3px}
+.invite[data-template="midnight"] .invite-hero{background-image:radial-gradient(circle at 16% 18%,color-mix(in srgb,var(--accent) 75%,transparent) 0 1px,transparent 2px),radial-gradient(circle at 77% 27%,color-mix(in srgb,var(--accent) 55%,transparent) 0 1px,transparent 2px),radial-gradient(circle at 32% 72%,color-mix(in srgb,var(--accent) 60%,transparent) 0 1px,transparent 2px)}
+.invite[data-template="midnight"] .invite-hero:before{inset:22px;border-width:1px}
+.invite[data-template="midnight"] .invite-hero:after{inset:34px;border-style:dotted}
+.invite[data-template="midnight"] .invite-hero h1{letter-spacing:.01em}
+.invite[data-template="midnight"] .event-card{background:linear-gradient(155deg,color-mix(in srgb,var(--soft) 78%,var(--bg)),var(--bg))}
+.invite[data-template="midnight"] .gallery-art{filter:saturate(.72);border-radius:2px}
+.invite[data-template="terra"] .invite-hero{background-image:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 65%)}
+.invite[data-template="terra"] .invite-hero:before{inset:22px 10% 22px;border-radius:200px 200px 0 0;border-width:2px}
+.invite[data-template="terra"] .invite-hero:after{inset:31px 12% 31px;border-radius:190px 190px 0 0;border-style:dashed}
+.invite[data-template="terra"] .invite-hero-ornament{font-size:150px;top:35px;opacity:.11}
+.invite[data-template="terra"] .event-card{border-radius:4px 4px 150px 150px}
+.invite[data-template="terra"] .event-card:before,.invite[data-template="terra"] .event-card:after{border-radius:3px 3px 135px 135px}
+.invite[data-template="quiet"] .invite-hero:before{inset:34px;border-width:1px}
+.invite[data-template="quiet"] .invite-hero:after{display:none}
+.invite[data-template="quiet"] .invite-hero-ornament{font-size:30px;top:65px;opacity:.45;transform:none}
+.invite[data-template="quiet"] .invite-hero h1{font:clamp(54px,8vw,82px)/1.05 var(--display);letter-spacing:-.055em}
+.invite[data-template="quiet"] .event-card{background:var(--bg);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.invite[data-template="quiet"] .event-card:before,.invite[data-template="quiet"] .event-card:after{inset:0;border:0}
+.invite[data-template="quiet"] .gallery-art:before{inset:0;border:0}
+.invite[data-template="rose"] .invite-hero{background-image:radial-gradient(ellipse at 50% 100%,color-mix(in srgb,var(--accent) 15%,transparent),transparent 47%)}
+.invite[data-template="rose"] .invite-hero:before{inset:25px 11%;border-radius:48% 48% 4px 4px}
+.invite[data-template="rose"] .invite-hero:after{inset:32px 13%;border-radius:46% 46% 0 0;border-style:dotted}
+.invite[data-template="rose"] .invite-hero h1{font-style:italic}
+.invite[data-template="rose"] .event-card{border-radius:6px 6px 120px 120px}
+.invite[data-template="rose"] .event-card:before,.invite[data-template="rose"] .event-card:after{border-radius:2px 2px 112px 112px}
+.invite[data-template="rose"] .gallery-art{border-radius:90px 90px 4px 4px}
+.invite[data-template="emerald"] .invite-hero:before{inset:20px;border:3px double color-mix(in srgb,var(--accent) 57%,transparent)}
+.invite[data-template="emerald"] .invite-hero:after{inset:31px;border-style:solid}
+.invite[data-template="emerald"] .invite-hero-ornament{transform:rotate(45deg);font-size:105px;opacity:.14}
+.invite[data-template="emerald"] .event-card{background:color-mix(in srgb,var(--soft) 75%,var(--bg));box-shadow:0 18px 35px #20382a16}
+.invite[data-template="emerald"] .event-card:before{inset:14px;border-width:2px}
+.invite[data-template="emerald"] .event-card:after{inset:21px}
+.invite[data-template="emerald"] .gallery-art{border:3px double color-mix(in srgb,var(--accent) 48%,transparent)}
+.invite[data-template="golden"] .invite-hero{background-image:radial-gradient(ellipse at 50% 35%,color-mix(in srgb,var(--accent) 15%,transparent),transparent 64%)}
+.invite[data-template="golden"] .invite-hero:before{inset:24px;border-radius:3px 3px 160px 160px}
+.invite[data-template="golden"] .invite-hero:after{inset:33px;border-radius:0 0 150px 150px;border-style:dashed}
+.invite[data-template="golden"] .invite-hero h1{font-weight:400}
+.invite[data-template="golden"] .event-card{border-radius:0 0 130px 130px}
+.invite[data-template="golden"] .event-card:before,.invite[data-template="golden"] .event-card:after{border-radius:0 0 120px 120px}
+.invite[data-template="golden"] .gallery-art{border-radius:2px 2px 95px 95px}
+
+@media(max-width:650px){
+ .invite[data-template="garden"] .invite-hero:before{inset:18px 8%}
+ .invite[data-template="garden"] .invite-hero:after{inset:25px calc(8% + 7px)}
+ .invite[data-template="hydrangea"] .invite-hero:before{inset:16px 7% 16px}
+ .invite[data-template="hydrangea"] .invite-hero:after{inset:23px 9% 23px}
+ .invite[data-template="midnight"] .invite-hero:before{inset:15px}
+ .invite[data-template="midnight"] .invite-hero:after{inset:24px}
+ .invite[data-template="terra"] .invite-hero:before{inset:18px 7% 18px}
+ .invite[data-template="quiet"] .invite-hero:before{inset:22px}
+ .invite[data-template="rose"] .invite-hero:before{inset:18px 7%}
+ .invite[data-template="rose"] .invite-hero:after{inset:25px 9%}
+ .invite[data-template="emerald"] .invite-hero:before{inset:15px}
+ .invite[data-template="emerald"] .invite-hero:after{inset:25px}
+ .invite[data-template="golden"] .invite-hero:before{inset:16px}
+ .invite[data-template="golden"] .invite-hero:after{inset:23px}
+}
