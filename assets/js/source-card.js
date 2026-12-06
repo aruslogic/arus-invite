@@ -14,7 +14,7 @@ const page=document.querySelector('#cardPage');
 page.classList.add(`theme-${template.id}`);
 page.style.setProperty('--paper',bg);page.style.setProperty('--ink',ink);page.style.setProperty('--accent',accent);page.style.setProperty('--wash',stage);
 document.querySelector('meta[name="theme-color"]').content=bg;
-document.title=`${template.name} � ${groom} & ${bride} | Arus Invite`;
+document.title=`${template.name} | ${groom} & ${bride} | Arus Invite`;
 const set=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=value;};
 ['coverGroom','heroGroom','fullGroom'].forEach(id=>set(id,groom));
 ['coverBride','heroBride','fullBride'].forEach(id=>set(id,bride));
