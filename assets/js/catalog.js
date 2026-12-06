@@ -1,84 +1,26 @@
-export const palettes={
- ivory:[
-  {key:'champagne',label:'Champagne',bg:'#f6f0e3',ink:'#345243',accent:'#b99b62',stage:'#e4dfd2'},
-  {key:'forest',label:'Forest',bg:'#173b30',ink:'#f4eddd',accent:'#d9bd80',stage:'#d7d9cd'},
-  {key:'rose',label:'Dusty Rose',bg:'#f3e7e3',ink:'#6a4945',accent:'#b98279',stage:'#e0d4cf'},
-  {key:'blue',label:'Midnight Blue',bg:'#1e2e43',ink:'#f1e8d5',accent:'#c8ae7b',stage:'#d6d8d9'},
-  {key:'sage',label:'Sage',bg:'#e7ecdf',ink:'#3b5546',accent:'#a68c59',stage:'#d9ded3'}
- ],
- garden:[
-  {key:'forest',label:'Forest',bg:'#173b30',ink:'#f4eddd',accent:'#d9bd80',stage:'#d6ded1'},
-  {key:'sage',label:'Sage',bg:'#e7ecdf',ink:'#3b5546',accent:'#a68c59',stage:'#d8dfd4'},
-  {key:'rose',label:'Blush',bg:'#f0e4df',ink:'#644742',accent:'#b78776',stage:'#e0d6cf'},
-  {key:'ivory',label:'Ivory',bg:'#faf6ec',ink:'#3c5546',accent:'#b39a68',stage:'#e7e0d2'},
-  {key:'plum',label:'Mulberry',bg:'#493244',ink:'#f4e9df',accent:'#c7a276',stage:'#dcd5da'}
- ],
- seri:[
-  {key:'champagne',label:'Champagne',bg:'#f3ead8',ink:'#4d342d',accent:'#aa8251',stage:'#e3d9ca'},
-  {key:'forest',label:'Forest',bg:'#233d32',ink:'#f0e7d6',accent:'#d3b878',stage:'#d5d9cf'},
-  {key:'terracotta',label:'Terracotta',bg:'#a8543b',ink:'#fff1df',accent:'#e3c18b',stage:'#e2d7cc'},
-  {key:'navy',label:'Royal Navy',bg:'#202e42',ink:'#f5edda',accent:'#d4b979',stage:'#d5d9df'},
-  {key:'plum',label:'Plum',bg:'#503849',ink:'#f7ede0',accent:'#d3ad7d',stage:'#ded6d8'}
- ],
- hydrangea:[
-  {key:'sky',label:'Powder Blue',bg:'#e8f2f8',ink:'#425a6a',accent:'#6c9ab3',stage:'#d7e6ec'},
-  {key:'slate',label:'Blue Slate',bg:'#4b5e70',ink:'#f5f0e7',accent:'#c3d5e2',stage:'#d4dce2'},
-  {key:'lilac',label:'Soft Lilac',bg:'#f1edf7',ink:'#574f68',accent:'#aa92bd',stage:'#e2dce9'},
-  {key:'sage',label:'Garden Sage',bg:'#e9eee6',ink:'#405447',accent:'#8eac9a',stage:'#dce4da'},
-  {key:'midnight',label:'Deep Blue',bg:'#213547',ink:'#f0f4f5',accent:'#94bed3',stage:'#d8e0e4'}
- ],
- midnight:[
-  {key:'ink',label:'Black Tie',bg:'#20242c',ink:'#f6f0e4',accent:'#d2b878',stage:'#d7d5cf'},
-  {key:'navy',label:'Midnight Navy',bg:'#1d2b42',ink:'#f4eee2',accent:'#aab9d0',stage:'#d5dbe2'},
-  {key:'plum',label:'Velvet Plum',bg:'#403344',ink:'#f6eee6',accent:'#d0a57f',stage:'#dcd5dd'},
-  {key:'forest',label:'Dark Forest',bg:'#18382e',ink:'#f1eadb',accent:'#c8ac74',stage:'#d8ded5'},
-  {key:'silver',label:'Silver Mist',bg:'#e9ebee',ink:'#3d4652',accent:'#8796a5',stage:'#d5d9dd'}
- ],
- terra:[
-  {key:'clay',label:'Burnt Clay',bg:'#a8543b',ink:'#fff2e4',accent:'#e6c892',stage:'#e1d4c8'},
-  {key:'sand',label:'Desert Sand',bg:'#f1e1c6',ink:'#604432',accent:'#b6814e',stage:'#e1d3bf'},
-  {key:'olive',label:'Olive Grove',bg:'#596448',ink:'#f5efdf',accent:'#d0b779',stage:'#dbdfd1'},
-  {key:'cocoa',label:'Cocoa',bg:'#4d3731',ink:'#f5ece0',accent:'#d6b18a',stage:'#ddd3c9'},
-  {key:'ivory',label:'Warm Ivory',bg:'#fbf3e6',ink:'#5c4335',accent:'#bb8954',stage:'#e8ded0'}
- ],
- quiet:[
-  {key:'paper',label:'Soft Paper',bg:'#faf8f2',ink:'#373a38',accent:'#9a9a89',stage:'#e6e3db'},
-  {key:'charcoal',label:'Charcoal',bg:'#303433',ink:'#f7f5ec',accent:'#b8ae93',stage:'#d7d8d3'},
-  {key:'taupe',label:'Warm Taupe',bg:'#e9e1d7',ink:'#4a4641',accent:'#9d8570',stage:'#ddd7ce'},
-  {key:'sage',label:'Quiet Sage',bg:'#e5e9e1',ink:'#414a42',accent:'#8d9b89',stage:'#d7ddd4'},
-  {key:'blue',label:'Slate Blue',bg:'#e7ebef',ink:'#424d59',accent:'#8d9cab',stage:'#d6dce1'}
- ],
- rose:[
-  {key:'blush',label:'Petal Blush',bg:'#f3e4e1',ink:'#654d4c',accent:'#b98584',stage:'#e5d8d4'},
-  {key:'mauve',label:'Mauve',bg:'#e6dbe4',ink:'#594958',accent:'#aa879e',stage:'#ddd5dd'},
-  {key:'burgundy',label:'Burgundy',bg:'#582f3c',ink:'#f7ece7',accent:'#ddb2aa',stage:'#ddd4d6'},
-  {key:'cream',label:'Rose Cream',bg:'#fcf5ed',ink:'#664a48',accent:'#bd9083',stage:'#e8ddd5'},
-  {key:'plum',label:'Plum Rose',bg:'#483846',ink:'#f4eaeb',accent:'#c99aa9',stage:'#ded5dc'}
- ],
- emerald:[
-  {key:'emerald',label:'Emerald',bg:'#163b30',ink:'#f5efdf',accent:'#d6bc83',stage:'#d8ddd3'},
-  {key:'sage',label:'Soft Sage',bg:'#e4eadf',ink:'#435448',accent:'#9eaa8d',stage:'#d5ddd3'},
-  {key:'champagne',label:'Champagne',bg:'#f4eddf',ink:'#355143',accent:'#b99a62',stage:'#e3ddcf'},
-  {key:'navy',label:'Navy',bg:'#24384a',ink:'#f2eee1',accent:'#cdbb8b',stage:'#d6dce0'},
-  {key:'rose',label:'Old Rose',bg:'#e9d9d4',ink:'#5a4946',accent:'#b68c7e',stage:'#ddd3cf'}
- ],
- golden:[
-  {key:'honey',label:'Honey Gold',bg:'#d8bd84',ink:'#463824',accent:'#fff0c9',stage:'#e6dcc6'},
-  {key:'dusk',label:'Dusk',bg:'#6d5b52',ink:'#faf1e6',accent:'#e5c58f',stage:'#ded8d2'},
-  {key:'copper',label:'Copper Glow',bg:'#a95f45',ink:'#fff0df',accent:'#efd09b',stage:'#e4d5c7'},
-  {key:'olive',label:'Olive Light',bg:'#e8e5d5',ink:'#4b513e',accent:'#a78c5c',stage:'#dcdccd'},
-  {key:'night',label:'Golden Night',bg:'#27322f',ink:'#f7efdf',accent:'#d7bb7e',stage:'#d6d8d1'}
- ]
-};
-export const templates=[
- {id:'ivory',name:'Ivory Elegance',number:'01',style:'THE CLASSIC',description:'Keanggunan helaian ivory, bingkai halus dan sentuhan emas lembut.',motif:'✳'},
- {id:'garden',name:'The Garden',number:'02',style:'THE BOTANICAL',description:'Lengkung romantis dan perincian bunga yang hidup.',motif:'❧'},
- {id:'seri',name:'Seri Warisan',number:'03',style:'THE HERITAGE',description:'Motif Nusantara bergeometri dengan warna warisan.',motif:'۞'},
- {id:'hydrangea',name:'Blue Hydrangea',number:'04',style:'THE FLORAL',description:'Inspirasi kad sebenar dengan bunga biru, cahaya lembut dan suasana tenang.',motif:'✿'},
- {id:'midnight',name:'Midnight Vows',number:'05',style:'THE EVENING',description:'Kontras gelap yang intim dengan perincian emas dan perak.',motif:'✦'},
- {id:'terra',name:'Terracotta Sun',number:'06',style:'THE EARTHEN',description:'Palet bumi, bentuk matahari dan kehangatan majlis senja.',motif:'☼'},
- {id:'quiet',name:'The Quiet Edit',number:'07',style:'THE MINIMAL',description:'Ruang lapang, garis bersih dan tipografi yang tenang.',motif:'—'},
- {id:'rose',name:'Rose Atelier',number:'08',style:'THE ROMANTIC',description:'Sentuhan merah jambu, kurva halus dan suasana editorial.',motif:'❀'},
- {id:'emerald',name:'Emerald Court',number:'09',style:'THE FORMAL',description:'Kemasan formal forest green dengan bingkai klasik yang tegas.',motif:'♧'},
- {id:'golden',name:'Golden Hour',number:'10',style:'THE CELEBRATION',description:'Tona madu, copper dan kilau hangat menjelang senja.',motif:'☀'}
+export const templates = [
+ {id:'blue-bloom',name:'Blue Bloom',style:'THE FLORAL ORIGINAL',description:'Kad floral biru yang menjadi inspirasi koleksi ini: lembut, romantik dan berlapis.',motif:'?',palette:[['Porcelain Blue','#e9f2f5','#334f61','#8bafbd','#d7e6e9'],['Dusty Rose','#f3e7e6','#654b50','#b77f89','#e8d9d7'],['Sage Garden','#e8eee5','#435849','#84977c','#d8e0d4'],['Golden Hour','#f3ead8','#594a35','#c09a5b','#e8ddc9'],['Ink Blue','#233544','#f5eee2','#c3a775','#d9e0df']]},
+ {id:'ivory-heirloom',name:'Ivory Heirloom',style:'THE TIMELESS CLASSIC',description:'Susun atur berbingkai halus, serif editorial dan ruang putih yang terasa seperti kad warisan.',motif:'?',palette:[['Warm Ivory','#f6f0e3','#4e493d','#b49a68','#e6dece'],['Forest & Gold','#203d32','#f7efdf','#d4b878','#d6ddd3'],['Blush Paper','#f2e6e2','#654d4b','#b9867b','#e4d7d1'],['Midnight','#25334a','#f6efdf','#c8ad73','#d8dce2'],['Soft Sage','#e8ecdf','#405443','#9a9169','#d9ded2']]},
+ {id:'garden-script',name:'Garden Script',style:'THE BOTANICAL',description:'Lengkung dedaun dan bentuk gerbang taman membingkai kisah yang natural dan intim.',motif:'?',palette:[['Fern','#e7eee5','#3c5645','#7f967a','#d8e1d5'],['Wild Rose','#f2e4e0','#684b48','#b87d76','#e5d5d0'],['Olive','#e9e8d8','#4e5239','#a39a61','#dcdcc9'],['Mauve','#eee6ed','#59485c','#a28aa1','#ded6dc'],['Deep Garden','#283b32','#f3ecdc','#cbb47b','#d9ddd3']]},
+ {id:'seri-nusantara',name:'Seri Nusantara',style:'THE HERITAGE',description:'Motif geometri tenunan dan susunan seperti manuskrip, diperhalus untuk jemputan moden.',motif:'?',palette:[['Songket Sand','#eee4d2','#523d30','#af8753','#ddd0ba'],['Batik Indigo','#24394b','#f4ead7','#c7a45e','#d9d9d2'],['Bunga Raya','#f1e1d8','#633d36','#b35e49','#dfd1c3'],['Pucuk Rebung','#e9ecdf','#3d5141','#998a58','#d6ddd0'],['Merah Delima','#532f35','#f6ead8','#d2ad75','#ddd5ce']]},
+ {id:'modern-editorial',name:'The Quiet Edit',style:'THE EDITORIAL',description:'Grid majalah, tipografi bersih dan aksen garis yang memberi ruang kepada cerita pasangan.',motif:'?',palette:[['Paper & Ink','#f3f0e9','#242b28','#b29b6d','#e2ddd2'],['Cobalt Note','#e9eef2','#29445a','#6b91ac','#d8e0e3'],['Olive Print','#ecebdd','#434737','#929269','#dcdaca'],['Rose Type','#f0e5e2','#524347','#b07c81','#e0d6d1'],['Black Tie','#252525','#f4efe5','#c3a971','#dad7cf']]},
+ {id:'terra-cotta',name:'Terra & Bloom',style:'THE SUN-WASHED',description:'Warna tanah liat, bentuk matahari dan bunga kering membawa suasana majlis luar.',motif:'',palette:[['Clay','#f0e2d7','#633f34','#b86f50','#dfd1c4'],['Apricot','#f5e9d9','#69513e','#c89159','#e8dbc9'],['Olive Clay','#e8e7da','#4c4a37','#a27550','#d9d6c6'],['Cinnamon','#603b32','#f5eadb','#d5a36c','#ddd1c8'],['Dusk Rose','#eee1df','#63494b','#b67c76','#dfd3d0']]},
+ {id:'jasmine-veil',name:'Jasmine Veil',style:'THE SOFT ROMANCE',description:'Kelopak putih, lengkung lembut dan tona pastel untuk kad yang ringan serta anggun.',motif:'?',palette:[['Jasmine','#f6f1e7','#4c574d','#b49c6d','#e7e0d1'],['Petal Pink','#f3e5e5','#654a53','#bb858f','#e4d5d6'],['Lilac Mist','#eee9f0','#554b5c','#a193ad','#ddd7e1'],['Morning Blue','#e6eef0','#3d5360','#88a6ae','#d6e1e2'],['Cream Gold','#f1e8d6','#5e4b35','#c1a063','#e0d6c3']]},
+ {id:'nocturne',name:'Nocturne',style:'THE EVENING AFFAIR',description:'Latar gelap, kilau bintang dan aksen metalik untuk jemputan malam yang dramatik.',motif:'?',palette:[['Velvet','#202b35','#f5eee1','#c9a866','#d3dadd'],['Aubergine','#352b39','#f4eadd','#c69c7b','#dcd4d8'],['Emerald Night','#1f3a32','#f3ecde','#ceb77d','#d2dad3'],['Garnet','#482d35','#f4eadc','#d0ab72','#ded4d1'],['Blue Hour','#263449','#f4eddf','#9fb0c2','#d9dce0']]},
+ {id:'coastal-tide',name:'Coastal Tide',style:'THE COASTAL',description:'Gerak ombak, biru laut dan pasir lembut untuk rasa lapang serta segar.',motif:'�',palette:[['Sea Glass','#e5eff0','#35505a','#7fa4aa','#d5e1df'],['Deep Tide','#203c49','#f1ecdf','#c7aa74','#d4dedf'],['Sandbar','#f1e9d8','#584e3d','#b69766','#e1d8c7'],['Coral Shore','#f1e3dd','#634640','#b97766','#e1d5cb'],['Harbour Grey','#e9eceb','#3f4e4d','#879995','#d7dedd']]},
+ {id:'citrus-grove',name:'Citrus Grove',style:'THE SUNLIT GARDEN',description:'Daun sitrus, warna cerah matang dan susun atur yang ceria tetapi tetap kemas.',motif:'?',palette:[['Lemon Leaf','#eff0df','#47523b','#a0a35e','#dfe0ce'],['Orange Blossom','#f3e7d9','#654b39','#c27c4d','#e2d5c6'],['Pomelo','#f1e4e2','#63474a','#b67b7d','#e1d4d0'],['Garden Mint','#e3eee6','#3e5749','#81a18d','#d3e1d8'],['Citrus Night','#303d32','#f4efdf','#d0b66d','#d7ddd1']]}
 ];
+
+export const demoCouples = [
+ ['Aiman','Sofea','22 Mei 2027','Sabtu','11.00 pagi - 4.00 petang','Glasshouse Seputeh, Kuala Lumpur','Keluarga Encik Rahman & Puan Salmah'],
+ ['Danish','Maya','5 Jun 2027','Sabtu','12.00 tengah hari - 5.00 petang','The Acre by Farm Fresh, Petaling Jaya','Keluarga Encik Firdaus & Puan Haryati'],
+ ['Haziq','Nadira','19 Jun 2027','Sabtu','11.30 pagi - 4.30 petang','Dewan Perdana Felda, Kuala Lumpur','Keluarga Encik Azlan & Puan Maznah'],
+ ['Imran','Aleeya','3 Julai 2027','Sabtu','12.00 tengah hari - 5.00 petang','Laman Kayangan, Shah Alam','Keluarga Encik Zulkifli & Puan Mariam'],
+ ['Rayyan','Elisa','17 Julai 2027','Sabtu','11.00 pagi - 4.00 petang','Tamarind Springs, Ampang','Keluarga Encik Hakim & Puan Faridah'],
+ ['Faris','Nurin','7 Ogos 2027','Sabtu','12.00 tengah hari - 5.00 petang','Ruma Puteh, Kuala Lumpur','Keluarga Encik Shahrul & Puan Noraini'],
+ ['Irfan','Qistina','21 Ogos 2027','Sabtu','11.30 pagi - 4.30 petang','Glasshouse at Seputeh, Kuala Lumpur','Keluarga Encik Mustaqim & Puan Hasnah'],
+ ['Adam','Hana','4 September 2027','Sabtu','8.00 malam - 11.00 malam','The Majestic Hotel Kuala Lumpur','Keluarga Encik Faizal & Puan Rohani'],
+ ['Aqil','Dahlia','18 September 2027','Sabtu','12.00 tengah hari - 5.00 petang','Saujana Hotel Kuala Lumpur','Keluarga Encik Khairul & Puan Zaleha'],
+ ['Zafran','Amelia','2 Oktober 2027','Sabtu','11.00 pagi - 4.00 petang','The Glasshouse, Seputeh, Kuala Lumpur','Keluarga Encik Nizam & Puan Kamariah']
+];
+
