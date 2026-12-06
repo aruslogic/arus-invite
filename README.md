@@ -1,6 +1,6 @@
 # ARUS INVITE
 
-**Beautiful Beginnings.** � premium digital wedding invitations by ARUS LOGIC.
+**Beautiful Beginnings.** — premium digital wedding invitations by ARUS LOGIC.
 
 This is a dependency-free static MVP for GitHub Pages. It includes the marketing landing page and one shared invitation renderer. No checkout, account system, guestbook storage, or Cloudflare production API is enabled.
 
@@ -16,11 +16,11 @@ Open `http://localhost:8000`. Template demos use URLs such as `invite.html?templ
 
 ## Project map
 
-- `index.html`, `assets/css/main.css`, `assets/js/main.js` � sales landing page and interactive catalogue.
-- `invite.html`, `assets/css/invite.css`, `assets/js/invite.js` � one shared, query-configured invitation engine.
-- `assets/js/catalog.js` � template descriptions and five color palettes per design.
-- `worker/` � Cloudflare Workers/D1 integration scaffold and initial schema for a later phase; it is not part of the static runtime.
-- `.github/workflows/pages.yml` � manually triggered GitHub Pages deployment workflow, so a source push does not deploy before review.
+- `index.html`, `assets/css/main.css`, `assets/js/main.js` — sales landing page and interactive catalogue.
+- `invite.html`, `assets/css/invite.css`, `assets/js/invite.js` — one shared, query-configured invitation engine.
+- `assets/js/catalog.js` — template descriptions and five color palettes per design.
+- `worker/` — Cloudflare Workers/D1 integration scaffold and initial schema for a later phase; it is not part of the static runtime.
+- `.github/workflows/pages.yml` — manually triggered GitHub Pages deployment workflow, so a source push does not deploy before review.
 
 ## Included in the demo
 
