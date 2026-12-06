@@ -1,0 +1,23 @@
+/* The shared invitation engine keeps common structure and behaviour while
+   these art directions give each collection its own visual signature. */
+.invite[data-template="ivory"] .invite-hero:before{border-style:double;border-width:3px}
+.invite[data-template="ivory"] .event-card{box-shadow:0 12px 35px #40352812}
+
+.invite[data-template="garden"] .invite-hero{background-image:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--accent) 12%,var(--bg)),transparent 53%)}
+.invite[data-template="garden"] .invite-hero:before{inset:24px 12% 24px;border-radius:190px 190px 4px 4px;border-style:solid}
+.invite[data-template="garden"] .invite-hero:after{inset:31px calc(12% + 7px) 31px;border-radius:184px 184px 0 0;border-style:dotted}
+.invite[data-template="garden"] .invite-hero h1{font-style:italic}
+.invite[data-template="garden"] .event-card{border-radius:150px 150px 0 0;overflow:hidden;background:color-mix(in srgb,var(--soft) 82%,var(--bg))}
+.invite[data-template="garden"] .event-card:before{border-radius:140px 140px 0 0;inset:13px 13px 0}
+.invite[data-template="garden"] .event-card:after{border-radius:132px 132px 0 0;inset:19px 19px 0}
+.invite[data-template="garden"] .gallery-art{border-radius:100px 100px 2px 2px}
+
+.invite[data-template="seri"] .invite-hero{background-image:linear-gradient(45deg,color-mix(in srgb,var(--accent) 6%,transparent) 25%,transparent 25%,transparent 75%,color-mix(in srgb,var(--accent) 6%,transparent) 75%),linear-gradient(45deg,color-mix(in srgb,var(--accent) 6%,transparent) 25%,transparent 25%,transparent 75%,color-mix(in srgb,var(--accent) 6%,transparent) 75%);background-size:22px 22px;background-position:0 0,11px 11px}
+.invite[data-template="seri"] .invite-hero:before{inset:24px;border-width:2px}
+.invite[data-template="seri"] .invite-hero:after{inset:34px;border-style:dashed}
+.invite[data-template="seri"] .invite-kicker.english{font-weight:600}
+.invite[data-template="seri"] .event-card{background:color-mix(in srgb,var(--soft) 72%,var(--bg))}
+.invite[data-template="seri"] .event-card:before{inset:20px;border-width:2px}
+.invite[data-template="seri"] .event-card:after{inset:28px;border-style:dashed}
+.invite[data-template="seri"] .gallery-art{border:1px solid color-mix(in srgb,var(--accent) 52%,transparent);outline:1px solid color-mix(in srgb,var(--accent) 24%,transparent);outline-offset:4px}
+@media(max-width:650px){.invite[data-template="garden"] .invite-hero:before{inset:18px 8%}.invite[data-template="garden"] .invite-hero:after{inset:25px calc(8% + 7px)}}

@@ -1,0 +1,12 @@
+name = "arus-invite-api"
+main = "src/index.js"
+compatibility_date = "2026-12-06"
+
+# Add the real database_id when provisioning the D1 database in the next phase.
+[[d1_databases]]
+binding = "DB"
+database_name = "arus-invite"
+database_id = "REPLACE_AFTER_PROVISIONING"
+
+[vars]
+ENVIRONMENT = "development"
